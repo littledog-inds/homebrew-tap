@@ -1,11 +1,11 @@
 # Homebrew Tap for Harness Manager (`hm`)
 
-Official Homebrew tap for [Harness Manager (`hm`)](https://github.com/ookla-ariel-ride/harness-mgr).
+Official Homebrew tap for [Harness Manager (`hm`)](https://github.com/littledog-inds/harness-mgr).
 
 ## Install
 
 ```bash
-brew install ookla-ariel-ride/tap/harness-mgr
+brew install littledog-inds/tap/harness-mgr
 hm --version
 ```
 
@@ -19,7 +19,7 @@ brew update && brew upgrade harness-mgr
 
 ```bash
 brew uninstall harness-mgr
-brew untap ookla-ariel-ride/tap
+brew untap littledog-inds/tap
 ```
 
 ## License
