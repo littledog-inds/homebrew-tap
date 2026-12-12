@@ -1,8 +1,8 @@
 class HarnessMgr < Formula
   desc "TUI and CLI to diagnose, update, and manage AI coding tools"
   homepage "https://github.com/littledog-inds/harness-mgr"
-  url "https://github.com/littledog-inds/harness-mgr/releases/download/v2.12.0/harness-mgr-2.12.0.tgz"
-  sha256 "62e597e5ab3d953f9fad7f33a352542e0a6080b856dbbc3b7e6856de04ab1495"
+  url "https://github.com/littledog-inds/harness-mgr/releases/download/v2.13.0/harness-mgr-2.13.0.tgz"
+  sha256 "71fc1d0db9483c8f89a5328c41e92c7077b50117b8a82583b7457b26072ca1e9"
   license "MIT"
 
   depends_on "node"
